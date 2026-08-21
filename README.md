@@ -1,4 +1,5 @@
-<img width="1366" height="768" alt="Screenshot 2026-08-19 153009" src="https://github.com/user-attachments/assets/9d54a87e-bf5b-4104-afe8-40da64e597d4" />
+<img width="1366" height="644" alt="Screenshot 2026-08-19 153009" src="https://github.com/user-attachments/assets/aeb8525b-6d4d-4f55-9769-4502657fe3bf" />
+
 # Personal AI Coach
 
 A study and interview coach that runs on your own laptop. It reads your PDFs,
