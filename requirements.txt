@@ -1,0 +1,16 @@
+# Core — all local, no API keys
+streamlit>=1.40
+ollama>=0.4
+pymupdf>=1.24
+fastembed>=0.4
+chromadb>=0.5
+pydantic-settings>=2.5
+
+# Drop 2
+ddgs>=6.0
+
+# Voice
+faster-whisper>=1.0      # local speech-to-text
+edge-tts>=6.1            # natural neural voice (free, keyless, needs internet)
+pyttsx3>=2.90            # offline Windows SAPI5 fallback
+soundfile>=0.12

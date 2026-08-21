@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Local data — never commit study material, resumes, or vector stores
+data/chroma/
+data/cache/
+data/documents/*
+data/resume/*
+data/projects/*
+!data/*/.gitkeep
+*.db
+*.log
