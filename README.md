@@ -1,3 +1,5 @@
+![Uploading Screenshot 2026-08-19 153009.png…]()
+
 # Personal AI Coach
 
 A study and interview coach that runs on your own laptop. It reads your PDFs,
