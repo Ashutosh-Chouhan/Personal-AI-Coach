@@ -1,5 +1,4 @@
-![Uploading Screenshot 2026-08-19 153009.png…]()
-
+<img width="1366" height="768" alt="Screenshot 2026-08-19 153009" src="https://github.com/user-attachments/assets/9d54a87e-bf5b-4104-afe8-40da64e597d4" />
 # Personal AI Coach
 
 A study and interview coach that runs on your own laptop. It reads your PDFs,
